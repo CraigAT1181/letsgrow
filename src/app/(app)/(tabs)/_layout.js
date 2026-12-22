@@ -1,6 +1,8 @@
 import { Tabs } from 'expo-router';
 import { Text } from 'react-native';
 import colors from '../../../constants/colors';
+import spacing from '../../../constants/spacing';
+import shadows from '../../../constants/shadows';
 import typography from '../../../constants/typography';
 
 const tabIcons = {
@@ -20,7 +22,11 @@ export default function PrimaryTabsLayout() {
         tabBarStyle: {
           backgroundColor: colors.surface,
           borderTopColor: colors.border,
-          paddingTop: 6,
+          borderTopWidth: 1,
+          minHeight: 66,
+          paddingTop: spacing.sm,
+          paddingBottom: spacing.sm,
+          ...shadows.tabBar,
         },
         tabBarLabelStyle: {
           ...typography.caption,
@@ -34,7 +40,9 @@ export default function PrimaryTabsLayout() {
           title: 'My Garden',
           tabBarAccessibilityLabel: 'My Garden tab',
           tabBarIcon: ({ focused }) => (
-            <Text style={{ fontSize: 19, opacity: focused ? 1 : 0.72 }}>{tabIcons.garden}</Text>
+            <Text style={[typography.tabIcon, { opacity: focused ? 1 : 0.72 }]}>
+              {tabIcons.garden}
+            </Text>
           ),
         }}
       />
@@ -44,7 +52,9 @@ export default function PrimaryTabsLayout() {
           title: 'Discover',
           tabBarAccessibilityLabel: 'Discover tab',
           tabBarIcon: ({ focused }) => (
-            <Text style={{ fontSize: 19, opacity: focused ? 1 : 0.72 }}>{tabIcons.discover}</Text>
+            <Text style={[typography.tabIcon, { opacity: focused ? 1 : 0.72 }]}>
+              {tabIcons.discover}
+            </Text>
           ),
         }}
       />
@@ -54,7 +64,9 @@ export default function PrimaryTabsLayout() {
           title: 'Missions',
           tabBarAccessibilityLabel: 'Missions tab',
           tabBarIcon: ({ focused }) => (
-            <Text style={{ fontSize: 19, opacity: focused ? 1 : 0.72 }}>{tabIcons.missions}</Text>
+            <Text style={[typography.tabIcon, { opacity: focused ? 1 : 0.72 }]}>
+              {tabIcons.missions}
+            </Text>
           ),
         }}
       />

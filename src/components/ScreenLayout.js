@@ -32,8 +32,8 @@ const styles = StyleSheet.create({
   content: { flex: 1 },
   scrollContent: {
     paddingHorizontal: spacing.pageHorizontal,
-    paddingTop: spacing.md,
-    paddingBottom: spacing.xxxl,
+    paddingTop: spacing.pageTop,
+    paddingBottom: spacing.pageBottom,
     gap: spacing.lg,
   },
 });

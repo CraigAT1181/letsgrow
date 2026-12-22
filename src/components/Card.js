@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 import colors from '../constants/colors';
 import spacing from '../constants/spacing';
+import shadows from '../constants/shadows';
 
 export default function Card({ children, onPress, style, accessibilityLabel }) {
   const Container = onPress ? Pressable : View;
@@ -26,8 +27,9 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
     borderColor: colors.border,
     borderWidth: 1,
-    borderRadius: spacing.radiusMedium,
-    padding: spacing.lg,
+    borderRadius: spacing.radiusLarge,
+    padding: spacing.cardPadding,
+    ...shadows.card,
   },
   pressed: { opacity: 0.8 },
 });

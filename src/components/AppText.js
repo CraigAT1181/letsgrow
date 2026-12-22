@@ -6,10 +6,13 @@ const variants = {
   hero: typography.hero,
   title: typography.title,
   heading: typography.heading,
+  cardTitle: typography.cardTitle,
   body: typography.body,
   bodyStrong: typography.bodyStrong,
+  supporting: typography.supporting,
   button: typography.button,
   caption: typography.caption,
+  label: typography.label,
 };
 
 export default function AppText({
